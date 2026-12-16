@@ -1,0 +1,46 @@
+{
+  "shipments": [
+    {
+      "shipment_id": "SHP-SBY-101",
+      "vehicle_id": "TRK-PERAK-01",
+      "route_id": "PERAK-SIER",
+      "origin": "Pelabuhan Tanjung Perak",
+      "destination": "Kawasan Industri Rungkut (SIER)",
+      "planned_distance_km": 24.0,
+      "planned_duration_hours": 1.5,
+      "sla_deadline": "2026-12-16T09:30:00+07:00",
+      "actual_arrival": "2026-12-16T09:20:00+07:00",
+      "status": "delivered",
+      "cargo_type": "container",
+      "expected_km_per_liter": 3.1,
+      "speed_limit_kmh": 65.0,
+      "corridor_radius_km": 2.0,
+      "cargo_units_ordered": 120,
+      "cargo_units_delivered": 120,
+      "damage_free": true,
+      "operating_cost_idr": 650000
+    },
+    {
+      "shipment_id": "SHP-SBY-102",
+      "vehicle_id": "TRK-COLD-04",
+      "route_id": "PERAK-PASURUAN",
+      "origin": "Pelabuhan Tanjung Perak",
+      "destination": "PIER Pasuruan Cold Hub",
+      "planned_distance_km": 62.0,
+      "planned_duration_hours": 2.0,
+      "sla_deadline": "2026-12-16T10:00:00+07:00",
+      "actual_arrival": "2026-12-16T10:55:00+07:00",
+      "status": "delayed",
+      "cargo_type": "cold_chain",
+      "target_temp_min_c": -4.0,
+      "target_temp_max_c": 2.0,
+      "expected_km_per_liter": 3.4,
+      "speed_limit_kmh": 80.0,
+      "corridor_radius_km": 2.5,
+      "cargo_units_ordered": 80,
+      "cargo_units_delivered": 78,
+      "damage_free": false,
+      "operating_cost_idr": 1280000
+    }
+  ]
+}
