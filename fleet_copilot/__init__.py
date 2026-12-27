@@ -37,4 +37,4 @@ __all__ = [
     "load_telemetry_json",
 ]
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
